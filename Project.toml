@@ -1,0 +1,9 @@
+[deps]
+CairoMakie = "13f3f980-e62b-5c42-98c6-ff1f3baf88f0"
+DataFramesMeta = "1313f7d8-7da2-5740-9ea0-a2ca25f37964"
+HypothesisTests = "09f84164-cd44-5f33-b23f-e6b0d136a0d5"
+MixtureDistributions = "0f861121-9663-4ebe-adb7-33cfeeb12166"
+OhMyThreads = "67456a42-1dca-4109-a031-0a68de7e3ad5"
+Pluto = "c3e4b0f8-55cb-11ea-2926-15256bba5781"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"
+TidierFiles = "8ae5e7a9-bdd3-4c93-9cc3-9df4d5d947db"
